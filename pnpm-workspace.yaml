@@ -7,6 +7,20 @@ catalog:
   vite: npm:@voidzero-dev/vite-plus-core@8.4.4000
   vite-plus: 1.11.0
 minimumReleaseAgeExclude:
+  # ecosystem-ci smoke test: preview build and freshly pinned toolchain packages
+  - "vite-plus"
+  - "@voidzero-dev/*"
+  - "@oxc-project/*"
+  - "oxfmt"
+  - "@oxfmt/*"
+  - "oxlint"
+  - "@oxlint/*"
+  - "tsrs"
+  - "@tsrs/*"
+  - "vitest"
+  - "@vitest/*"
+  - "yuku"
+  - "@yuku-toolchain/*"
   - "@cloudflare/build-output-utils@1.0.3"
   - "@cloudflare/runtime-types@1.0.5"
   - "@cloudflare/vite-plugin@2.1.1"
