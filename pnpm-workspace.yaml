@@ -4,8 +4,8 @@ allowBuilds:
   protobufjs: false
   workerd: true
 catalog:
-  vite: npm:@voidzero-dev/vite-plus-core@8.4.4000
-  vite-plus: 1.11.0
+  vite: npm:@voidzero-dev/vite-plus-core@0.0.0-commit.ef3dda5674d594cfc322d6630da10453ddef9fa0
+  vite-plus: 0.0.0-commit.ef3dda5674d594cfc322d6630da10453ddef9fa0
 minimumReleaseAgeExclude:
   # ecosystem-ci smoke test: preview build and freshly pinned toolchain packages
   - "vite-plus"
@@ -45,3 +45,8 @@ overrides:
   vite@*: "catalog:"
 skills:
   dirs: []
+peerDependencyRules:
+  allowAny:
+    - vite
+  allowedVersions:
+    vite: "*"
